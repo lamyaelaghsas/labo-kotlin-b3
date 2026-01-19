@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="QUE VOULEZ-VOUS FAIRE?"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/buttonModifier"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MODIFIER"
+        android:textSize="16sp"
+        android:backgroundTint="#2E7302"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/buttonReserver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RÉSERVER"
+        android:textSize="16sp"
+        android:backgroundTint="#2E7302"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/buttonSupprimer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SUPPRIMER"
+        android:textSize="16sp"
+        android:backgroundTint="#2E7302"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/buttonAnnuler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ANNULER"
+        android:textSize="16sp"
+        android:backgroundTint="#D3D3D3"
+        android:textColor="#000000"/>
+
+</LinearLayout>

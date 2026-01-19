@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Consultation Médecin</string>
+
+    <string name="login_title">Connexion Médecin</string>
+    <string name="login_hint">Login</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+
+    <string name="welcome_doctor">Bienvenue Dr. %s</string>
+    <string name="logout_button">Déconnexion</string>
+
+    <string name="btn_add_patient">AJOUTER\nPATIENT</string>
+    <string name="btn_add_consultation">AJOUTER\nCONSULTATION</string>
+    <string name="btn_search">RECHERCHER</string>
+
+    <string name="col_id">ID</string>
+    <string name="col_patient">PATIENT</string>
+    <string name="col_raison">RAISON</string>
+    <string name="col_date">DATE</string>
+    <string name="col_heure">HEURE</string>
+
+    <string name="dialog_action_title">QUE VOULEZ-VOUS FAIRE?</string>
+    <string name="dialog_modifier">MODIFIER</string>
+    <string name="dialog_reserver">RÉSERVER</string>
+    <string name="dialog_supprimer">SUPPRIMER</string>
+    <string name="dialog_annuler">ANNULER</string>
+
+    <string name="dialog_modifier_title">MODIFIER CONSULTATION</string>
+    <string name="dialog_reserver_title">RÉSERVER CONSULTATION</string>
+    <string name="dialog_supprimer_title">SUPPRIMER CONSULTATION</string>
+    <string name="dialog_add_patient_title">AJOUTER PATIENT</string>
+    <string name="dialog_add_consultation_title">AJOUTER CONSULTATION</string>
+    <string name="dialog_rechercher_title">RECHERCHER</string>
+
+    <string name="hint_date">Date (yyyy-MM-dd)</string>
+    <string name="hint_heure">Heure (HH:mm)</string>
+    <string name="hint_id_patient">ID Patient</string>
+    <string name="hint_raison">Raison</string>
+    <string name="hint_nom">Nom</string>
+    <string name="hint_prenom">Prénom</string>
+    <string name="hint_date_debut">Date début (yyyy-MM-dd)</string>
+    <string name="hint_date_fin">Date fin (yyyy-MM-dd)</string>
+    <string name="hint_nom_patient">Nom patient</string>
+    <string name="hint_prenom_patient">Prénom patient</string>
+
+    <string name="btn_valider">Valider</string>
+    <string name="btn_ajouter">Ajouter</string>
+    <string name="btn_annuler">Annuler</string>
+    <string name="btn_rechercher">Rechercher</string>
+
+    <string name="confirm_delete">Êtes-vous sûr de vouloir supprimer cette consultation?</string>
+    <string name="filter_patient">Filtrer par patient :</string>
+    <string name="filter_dates">OU filtrer par dates :</string>
+    <string name="no_selection">Veuillez sélectionner une consultation</string>
+    <string name="loading">Chargement...</string>
+    <string name="no_consultations">Aucune consultation trouvée</string>
+
+    <string name="toast_modified">Consultation modifiée</string>
+    <string name="toast_reserved">Consultation réservée</string>
+    <string name="toast_deleted">Consultation supprimée</string>
+    <string name="toast_patient_added">Patient ajouté</string>
+    <string name="toast_consultation_added">Consultation ajoutée</string>
+    <string name="toast_search_done">Recherche effectuée</string>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RÉSERVER CONSULTATION"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/editTextIdPatient"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ID Patient"
+        android:inputType="number"
+        android:autofillHints="none"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/editTextRaison"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Raison"
+        android:inputType="text"
+        android:autofillHints="none"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonAnnuler"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Annuler"
+            android:backgroundTint="#D3D3D3"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/buttonValider"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Valider"
+            android:backgroundTint="#2E7302"/>
+    </LinearLayout>
+
+</LinearLayout>

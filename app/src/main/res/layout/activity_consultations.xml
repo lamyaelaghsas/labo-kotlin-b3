@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!--En tete docteur + btn deconnexion -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1C4601"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/textViewDoctorName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Consultation du Dr."
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#EFFEE6"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true" />
+
+        <ImageButton
+            android:id="@+id/buttonLogout"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="#FA4F05"
+            android:src="@android:drawable/ic_lock_power_off"
+            android:contentDescription="Déconnexion"
+            app:tint="#EFFEE6" />
+
+    </RelativeLayout>
+
+    <!--Boutons-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/buttonAddPatient"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="AJOUTER\nPATIENT"
+            android:textSize="11sp"
+            android:backgroundTint="#2E7302"
+            android:textColor="#EFFEE6"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/buttonAddConsultation"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="AJOUTER\nCONSULTATION"
+            android:textSize="10sp"
+            android:backgroundTint="#2E7302"
+            android:textColor="#EFFEE6"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/buttonSearch"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="RECHERCHER"
+            android:textSize="11sp"
+            android:backgroundTint="#2E7302"
+            android:textColor="#EFFEE6"
+            android:layout_margin="4dp"/>
+
+    </LinearLayout>
+
+    <!--Tableau-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#1C4601"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.8"
+            android:text="ID"
+            android:textStyle="bold"
+            android:textColor="#EFFEE6"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="PATIENT"
+            android:textStyle="bold"
+            android:textColor="#EFFEE6"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.5"
+            android:text="RAISON"
+            android:textStyle="bold"
+            android:textColor="#EFFEE6"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.5"
+            android:text="DATE"
+            android:textStyle="bold"
+            android:textColor="#EFFEE6"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="HEURE"
+            android:textStyle="bold"
+            android:textColor="#EFFEE6"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+    <!--Liste consultations-->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/linearLayoutConsultations"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+</LinearLayout>
